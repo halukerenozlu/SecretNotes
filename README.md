@@ -2,7 +2,7 @@
 
 **Secret Notes** is a modern, secure desktop application built with Python that allows you to encrypt and store your private thoughts, passwords, or sensitive data locally. It uses strong symmetric encryption, ensuring that your notes can only be read with the correct master key.
 
-![Secret Notes Screenshot](app_screenshot.png)
+![Secret Notes Screenshot](docs/app_screenshot.png)
 
 
 ## ✨ Features
